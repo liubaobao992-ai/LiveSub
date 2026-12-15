@@ -1,0 +1,13 @@
+{
+    "manifest_version": 3,
+    "name": "随声字幕",
+    "version": "0.1.0",
+    "description": "在视频页点按扩展，按提示打开随声字幕并授权共享。返回网页内播放，再点扩展可隐藏字幕。",
+    "icons": { "48": "icon-48.png", "96": "icon-96.png", "128": "icon-128.png" },
+    "action": {
+        "default_title": "随声字幕",
+        "default_icon": { "48": "icon-48.png", "96": "icon-96.png" }
+    },
+    "permissions": [ "activeTab", "scripting", "nativeMessaging" ],
+    "background": { "scripts": ["background.js"], "persistent": false }
+}
